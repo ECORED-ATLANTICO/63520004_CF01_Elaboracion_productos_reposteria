@@ -7,7 +7,7 @@
         span 1
       h1 Generalidades y normativa en la elaboración de repostería
 
-    img(src="@/assets/curso/tema1/1.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema1/1.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2
       .col-lg-10(data-aos="fade-up")
@@ -36,7 +36,7 @@
               .row.justify-content-center.mb-3
                 .col-5
                   figure
-                    img(src='@/assets/curso/tema1/3.svg', alt='Texto que describa la imagen')
+                    img(src='@/assets/curso/tema1/3.svg', alt='')
         
               h3.bg-color-5.p-2.mb-4.text-center Inocuidad del producto
               p.text-center Al prevenir la proliferación de microorganismos patógenos como Salmonella o E. coli, que pueden encontrar en cremas, huevos o leche un medio propicio para su desarrollo.
@@ -45,7 +45,7 @@
               .row.justify-content-center.mb-3
                 .col-5
                   figure
-                    img(src='@/assets/curso/tema1/4.svg', alt='Texto que describa la imagen')
+                    img(src='@/assets/curso/tema1/4.svg', alt='')
         
               h3.bg-color-5.p-2.mb-4.text-center Calidad consistente
               p.text-center Un entorno de trabajo ordenado y limpio permite seguir las recetas al pie de la letra, reduciendo la variabilidad y asegurando un producto final uniforme.
@@ -54,7 +54,7 @@
               .row.justify-content-center.mb-3
                 .col-5
                   figure
-                    img(src='@/assets/curso/tema1/5.svg', alt='Texto que describa la imagen')
+                    img(src='@/assets/curso/tema1/5.svg', alt='')
         
               h3.bg-color-5.p-2.mb-4.text-center Imagen y confianza
               p.text-center Un taller que cumple con las BPM proyecta profesionalismo y genera confianza en los clientes y autoridades sanitarias.
@@ -63,7 +63,7 @@
               .row.justify-content-center.mb-3
                 .col-5
                   figure
-                    img(src='@/assets/curso/tema1/6.svg', alt='Texto que describa la imagen')
+                    img(src='@/assets/curso/tema1/6.svg', alt='')
         
               h3.bg-color-5.p-2.mb-4.text-center Reducción de pérdidas
               p.text-center  Al manipular y almacenar correctamente los insumos, se minimiza el deterioro y el desperdicio de alimentos.
@@ -162,7 +162,7 @@
     #t_1_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 1.3 El perfil del repostero y la seguridad en el área de trabajo
     
-    img(src="@/assets/curso/tema1/13.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema1/13.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10(data-aos="fade-up")

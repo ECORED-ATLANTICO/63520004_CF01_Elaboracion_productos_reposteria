@@ -40,35 +40,35 @@
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/3.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/3.png', alt='')
             .col-lg-8.mb-4.mb-lg-0.order-1
               h4 Harina de trigo
               p.mb-0 La más utilizada. Su calidad depende del contenido y calidad de las proteínas (gluten). Este ingrediente contiene proteínas que, al mezclarse con líquidos y someterse al amasado o batido, forman el gluten, una red que ayuda a retener gases durante la cocción. Gracias a esta propiedad, las preparaciones logran volumen, textura y estabilidad, aspectos fundamentales para obtener productos de repostería de buena calidad.
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/4.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/4.png', alt='')
             .col-lg-8.mb-4.mb-lg-0.order-1
               h4 Harina de fuerza (alta en gluten)
               p.mb-0 Ideal para masas que requieren mucha estructura, como panes, hojaldre y masas fermentadas. Se caracteriza por tener un mayor contenido de proteínas, lo que favorece la formación de gluten durante la preparación de las masas. Esta característica permite obtener masas más elásticas, resistentes y con mayor capacidad para retener los gases producidos durante la fermentación o cocción.
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/5.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/5.png', alt='')
             .col-lg-8.mb-4.mb-lg-0.order-1
               h4 Harina floja (baja en gluten)
               p.mb-0 Es un tipo de harina de trigo que se caracteriza por tener un menor contenido de proteínas y, por lo tanto, formar menos gluten durante la preparación de las masas. Perfecta para masas batidas, bizcochos, galletas y pasteles, donde se busca una textura tierna y esponjosa.
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/6.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/6.png', alt='')
             .col-lg-8.mb-4.mb-lg-0.order-1
               h4 Harina todo uso
               p.mb-0 La harina de todo uso es un tipo de harina de trigo versátil que se caracteriza por tener un contenido de proteínas intermedio, lo que permite utilizarla en una amplia variedad de preparaciones. Gracias a este equilibrio, puede emplearse tanto en productos de repostería como en algunas elaboraciones de panadería.
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/7.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/7.png', alt='')
             .col-lg-8.mb-4.mb-lg-0.order-1
               h4 Otras harinas
               p Estas harinas pueden variar en sabor, textura y valor nutricional, lo que permite diversificar las recetas y adaptarlas a distintas necesidades o preferencias alimentarias.
@@ -185,7 +185,7 @@
     #t_3_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 3.2 Clasificación de insumos complementarios: lácteos, chocolates, frutas y aditivos
     
-    img(src="@/assets/curso/tema3/15.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema3/15.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10(data-aos="fade-up")
@@ -197,7 +197,7 @@
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/16.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/16.png', alt='')
             .col-lg-8.mb-4.mb-md-0.order-1
               h4 Lácteos
               p <b>Leche</b>: entera, semidesnatada o desnatada. La grasa de la leche entera aporta sabor y terneza. Se puede usar en polvo (rehidratada) para mayor duración.
@@ -208,7 +208,7 @@
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/17.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/17.png', alt='')
             .col-lg-8.mb-4.mb-md-0.order-1
               h4 Chocolate
               p <b>Chocolate blanco</b>: contiene manteca de cacao, leche y azúcar, pero no pasta de cacao. Es muy dulce y delicado.
@@ -222,7 +222,7 @@
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/18.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/18.png', alt='')
             .col-lg-8.mb-4.mb-md-0.order-1
               h4 Frutas
               p <b>Frescas</b>: frutas de temporada (fresas, frambuesas, moras, manzanas, peras, duraznos) para decorar, rellenar, hacer compotas o <em>coulis</em>.
@@ -234,7 +234,7 @@
           .row.justify-content-center.align-items-center.p-3.p-lg-5
             .col-lg-4.mb-3.mb-lg-0.order-2
               figure
-                img(src='@/assets/curso/tema3/19.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/19.png', alt='')
             .col-lg-8.mb-4.mb-md-0.order-1
               h4 Aditivos
               p <b>Estabilizantes y espesantes</b>: gelatina (en polvo o láminas, para dar firmeza a <em>mousses</em> y postres fríos), pectina (para espesar mermeladas), almidón de maíz (maicena).

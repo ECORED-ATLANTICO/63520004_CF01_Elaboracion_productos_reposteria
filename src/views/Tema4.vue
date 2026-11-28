@@ -7,7 +7,7 @@
         span 4
       h1 Proceso de alistamiento y diagramas de flujo
     
-    img(src="@/assets/curso/tema4/1.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema4/1.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-8(data-aos="fade-up")
@@ -159,7 +159,7 @@
     #t_4_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 4.3 Técnicas de pesaje, medición y pre-preparación de ingredientes
     
-    img(src="@/assets/curso/tema4/20.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema4/20.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10(data-aos="fade-up")

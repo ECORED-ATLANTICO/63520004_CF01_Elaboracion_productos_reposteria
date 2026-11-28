@@ -8,7 +8,7 @@
           i.fas.fa-info
       h1 Introducción
     
-    img(src="@/assets/curso/intro/1.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/intro/1.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10(data-aos="fade-up")

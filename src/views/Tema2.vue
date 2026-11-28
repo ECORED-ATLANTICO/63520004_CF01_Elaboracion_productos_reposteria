@@ -7,7 +7,7 @@
         span 2
       h1 Maquinaria y herramientas en repostería
     
-    img(src="@/assets/curso/tema2/1.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema2/1.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10(data-aos="fade-up")
@@ -105,7 +105,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/9.png", alt="alt")
+              img(src="@/assets/curso/tema2/9.png", alt="")
           .crd_hover_txt--body
             h4.mb-3 Neveras (refrigeradores)
             p.mb-0 Indispensables para conservar materias primas perecederas (lácteos, huevos, frutas frescas) y productos terminados o en proceso (cremas, masas quebradas, postres fríos). La temperatura ideal de refrigeración oscila entre 2 °C y 5 °C.
@@ -114,7 +114,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/10.png", alt="alt")
+              img(src="@/assets/curso/tema2/10.png", alt="")
           .crd_hover_txt--body
             h4.mb-3 Congeladores (<em>freezers</em>) 
             p.mb-0 Permiten la conservación a largo plazo de materias primas (mantequilla, frutas congeladas) y de productos semiterminados o terminados (masas congeladas, helados). Su temperatura debe ser de -18 °C o inferior.
@@ -123,7 +123,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/11.png", alt="alt")
+              img(src="@/assets/curso/tema2/11.png", alt="")
           .crd_hover_txt--body
             h4.mb-3 Abatidores de temperatura
             p.mb-0 Equipos de alta gama que reducen rápidamente la temperatura de un producto caliente (de 65 °C a 10 °C en menos de 90 minutos). Esto evita la proliferación bacteriana y preserva la textura y sabor de preparaciones como cremas pasteleras o bizcochos.
@@ -200,7 +200,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/18.png", alt="alt")
+              img(src="@/assets/curso/tema2/18.png", alt="")
           .crd_hover_txt--body
             h4.mb-3 Cuchillos y espátulas
             p.mb-0 Desde cuchillos de sierra para cortar bizcochos, hasta espátulas rectas y acodadas para alisar y decorar.
@@ -209,7 +209,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/19.png", alt="alt")
+              img(src="@/assets/curso/tema2/19.png", alt="")
           .crd_hover_txt--body.w-100
             h4.mb-3 Tijeras y cortadores de pasta
             p.mb-0  Para cortar y dar forma a masas.
@@ -219,7 +219,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/20.png", alt="alt")
+              img(src="@/assets/curso/tema2/20.png", alt="")
           .crd_hover_txt--body
             h4.mb-3 Raspadores de mesa (<em>cornés</em>)
             p.mb-0 Indispensables para limpiar la superficie de trabajo, dividir masas y recoger ingredientes.
@@ -228,7 +228,7 @@
         .crd_hover_txt(data-aos="flip-left").tarjeta
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema2/21.png", alt="alt")
+              img(src="@/assets/curso/tema2/21.png", alt="")
           .crd_hover_txt--body.w-100
             h4.mb-3 Brochas y pinceles
             p.mb-0 Para pintar con huevo, almíbar o mantequilla derretida.
@@ -238,7 +238,7 @@
         img.titulo-con-imagen__imagen(src="@/assets/componentes/1.svg")
         h3.titulo-con-imagen__texto Moldes
     
-    img(src="@/assets/curso/tema2/22.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema2/22.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10(data-aos="fade-up")
@@ -297,7 +297,7 @@
         #t_2_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
           h2 2.3 Manuales de procedimiento: operación, ensamble y seguridad técnica de los equipos
         
-        img(src="@/assets/curso/tema2/25.png", alt="Imagen decorativa")
+        img(src="@/assets/curso/tema2/25.png", alt="")
         
         .row.justify-content-center.align-items-center.z-2.mb-5
           .col-lg-10(data-aos="fade-up")
@@ -372,7 +372,7 @@
     #t_2_4.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 2.4 Protocolos de mantenimiento preventivo y desinfección de herramientas
     
-    img(src="@/assets/curso/tema2/34.png", alt="Imagen decorativa")
+    img(src="@/assets/curso/tema2/34.png", alt="")
     
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col-lg-10(data-aos="fade-up")
@@ -454,7 +454,7 @@
             .crd_hover_txt(data-aos="flip-left").tarjeta
               .crd_hover_txt--img
                 figure
-                  img(src="@/assets/curso/tema2/35.png", alt="alt")
+                  img(src="@/assets/curso/tema2/35.png", alt="")
               .crd_hover_txt--body
                 h4.mb-3 Diario
                 p.mb-0 Limpieza y desinfección superficial: lavar <em>bowl</em> y batidores; limpiar puerta del horno; vaciar y limpiar nevera.
@@ -464,7 +464,7 @@
             .crd_hover_txt(data-aos="flip-left").tarjeta
               .crd_hover_txt--img
                 figure
-                  img(src="@/assets/curso/tema2/36.png", alt="alt")
+                  img(src="@/assets/curso/tema2/36.png", alt="")
               .crd_hover_txt--body
                 h4.mb-3 Semanal
                 p.mb-0 Limpieza profunda: revisar y limpiar juntas de goma (neveras, hornos); limpiar interior del horno con producto específico; verificar calibración de básculas.
@@ -473,7 +473,7 @@
             .crd_hover_txt(data-aos="flip-left").tarjeta
               .crd_hover_txt--img
                 figure
-                  img(src="@/assets/curso/tema2/37.png", alt="alt")
+                  img(src="@/assets/curso/tema2/37.png", alt="")
               .crd_hover_txt--body
                 h4.mb-3 Mensual/trimestral
                 p.mb-0 Mantenimiento técnico: lubricar partes móviles; revisar fugas de gas; verificar carga de gas refrigerante.
